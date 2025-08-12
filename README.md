@@ -31,9 +31,7 @@ Built with **Python**, **Streamlit**, and **transformers-based models**.
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/jagannath4/Image-to-Story-to-Speech-Generation-Using-LLM
-   cd image-story-speech-llm
-
+   git clone https://github.com/Banishgowdads/Image-To-story-Using-LLM
 
    Create a virtual environment (optional but recommended)
 
